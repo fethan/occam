@@ -22,7 +22,7 @@ Solve the observed problem with the fewest assumptions and moving parts.
 
 ## Output Shape
 
-Match the user's language and use these four parts:
+Match the user's language (translate the four labels below too):
 
 - **Most likely cause / simplest fix:** 1–2 sentences.
 - **Assumptions:** Up to 3 short bullets.
